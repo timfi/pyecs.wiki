@@ -1,1 +1,1 @@
-Welcome to the pyecs wiki!
+_A simple implementation of the Entity-Component pattern._
